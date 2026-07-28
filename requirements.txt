@@ -1,0 +1,8 @@
+transformers
+accelerate
+bitsandbytes
+torch
+pypdf
+gradio
+huggingface_hub
+requests
