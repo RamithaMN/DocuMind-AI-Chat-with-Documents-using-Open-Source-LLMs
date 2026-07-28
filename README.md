@@ -49,7 +49,3 @@ You'll also need a [Hugging Face access token](https://huggingface.co/settings/t
 - [pypdf](https://github.com/py-pdf/pypdf) — PDF text extraction
 - [Gradio](https://www.gradio.app/) — interactive UI
 
-## Notes
-
-- Models used include `microsoft/Phi-4-mini-instruct`, with alternatives like `Qwen2.5`, `Gemma`, and `Llama` explored as practice exercises.
-- The Q&A approach here truncates/fits document text directly into the prompt rather than using a full retrieval (RAG) pipeline with embeddings/vector search.
